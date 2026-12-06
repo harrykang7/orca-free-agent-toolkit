@@ -58,7 +58,45 @@ quotas and availability change without notice. Treat these as anecdotes, not ben
 - **Not measured:** actual savings in paid-agent usage. Any percentage you may see in the maintainer's private notes is an estimate, not data,
   and is deliberately not claimed here.
 
-## Status and scope
+## Verification status
+
+What was actually tested, and how far. "Verified" means observed working once in the author's environment (Windows 10, 2026-12-06), not proven in general.
+
+| Area | Status | Evidence / limit |
+|---|---|---|
+| FreeLLMAPI portable build runs on Windows, loopback-only | Verified | Checksum matched the release; port bound to 127.0.0.1 |
+| Launcher: start, duplicate guard, health check, log rotation | Verified (author's machine) | Error path of the shipped script re-tested for this release; restart-on-hang path not re-run |
+| Tool-calling probes on the kept free models | Verified (single run each) | Quotas and models change; re-probe yourself |
+| Failover before stream commit; model switch mid tool-call | Verified (induced failures, n=1) | See [routing-and-failover.md](docs/routing-and-failover.md) |
+| OpenCode as an Orca worker; Roblox Studio MCP call | Verified (small tasks) | Needs `--model` omitted on Orca 1.4.278 / OpenCode 2.4.5 |
+| Code quality of free models | **Partial** | 11/12 Luau parse, 4/5 Python pass; Luau never executed ([benchmarks](benchmarks/README.md)) |
+| Complex multi-file / visual work on free models | **Failed once** | Reassigned to a paid agent ([failure-cases.md](docs/failure-cases.md)) |
+| Google Gemini larger models, Mistral, HuggingFace, Ollama Cloud | **Failed / disabled** | Timeouts, 402/403, empty catalogs |
+| Paid-agent savings | **Not measured** | No data is claimed |
+| macOS / Linux | **Not tested** | Scripts are Windows PowerShell |
+| OpenCode GUI "computer use" | **Not tested** | |
+
+## Project status
+
+This is an **early-stage** project (pre-1.0, single maintainer). The author plans to keep developing it in public: new experience reports,
+error-resolution write-ups, benchmarks and fixes will be added over time, and outside contributions are welcome
+([CONTRIBUTING.md](CONTRIBUTING.md)). English is the primary language and the canonical text of all docs; translations may be added separately.
+
+## Sources and official projects
+
+This repository is an independent, unofficial community project. For the real tools, use their official pages:
+
+- Orca: <https://github.com/stablyai/orca> (MIT)
+- FreeLLMAPI: <https://github.com/tashfeenahmed/freellmapi> (MIT; its README says the router is for personal experimentation, not production)
+- OpenCode: <https://github.com/anomalyco/opencode> (MIT)
+- StyLua (used for syntax checks): <https://github.com/JohnnyMorganz/StyLua>
+
+Nothing from those projects is copied into this repo. Our MIT license covers only the scripts, configs and docs written here.
+FreeLLMAPI's "personal experimentation only" statement describes how the router itself should be used and how upstream providers' terms still apply;
+it does not restrict publishing separate documentation, but it is why this toolkit is aimed at personal, small-scale experimentation and does not
+help share keys or bypass quotas.
+
+## Scope
 
 Early, single-maintainer, Windows-first. No users, stars, or contributors are claimed. Contributions with reproducible
 measurements, other OSes, and failure reports are the most useful kind: see [CONTRIBUTING.md](CONTRIBUTING.md).

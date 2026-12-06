@@ -2,6 +2,8 @@
 
 Thanks for helping. This is an independent community project; there is no company behind it.
 
+Issues, pull requests and docs are in **English** (the canonical language). Translations are welcome as separate files; the English text wins on conflict.
+
 ## What helps most
 1. **Reproduction reports**: your OS, tool versions, what worked, what did not (failures are as valuable as successes).
 2. **Measurements** with environment, date, n, and limits (copy the style of `benchmarks/README.md`).

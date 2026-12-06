@@ -1,0 +1,14 @@
+name: Experience / bug report
+description: Share a reproduction, failure, or measurement
+body:
+  - type: markdown
+    attributes:
+      value: "Do not paste API keys, tokens, personal paths, or private code. Redact first."
+  - type: input
+    attributes: {label: "OS and tool versions (Orca / OpenCode / FreeLLMAPI)"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "What you did and what happened"}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: "What you expected"}
