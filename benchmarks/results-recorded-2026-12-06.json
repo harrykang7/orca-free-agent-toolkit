@@ -1,0 +1,127 @@
+{
+  "glm-5.3-flash": {
+    "model": "glm-5.3-flash",
+    "t1": {
+      "status": "PARTIAL(syn=False,strict=True,meth=True)",
+      "sec": 22.93,
+      "via": "nvidia/z-ai/glm-5.3-flash",
+      "tokens": 1348
+    },
+    "t2": {
+      "status": "PARTIAL(syn=False,while=True,ge=True,guard=True)",
+      "sec": 16.06,
+      "via": "nvidia/z-ai/glm-5.3-flash",
+      "tokens": 1008
+    },
+    "t3": {
+      "status": "FAIL(rc=0)",
+      "sec": 31.91,
+      "via": "nvidia/z-ai/glm-5.3-flash",
+      "tokens": 1314
+    }
+  },
+  "qwen3.8-27b": {
+    "model": "qwen3.8-27b",
+    "t1": {
+      "status": "PARTIAL(syn=False,strict=True,meth=True)",
+      "sec": 1.03,
+      "via": "groq/qwen/qwen3.8-27b",
+      "tokens": 554
+    },
+    "t2": {
+      "status": "PARTIAL(syn=False,while=True,ge=True,guard=True)",
+      "sec": 0.47,
+      "via": "groq/qwen/qwen3.8-27b",
+      "tokens": 351
+    },
+    "t3": {
+      "status": "FAIL",
+      "sec": 0.15,
+      "err": "HTTP Error 413: Payload Too Large"
+    }
+  },
+  "nemotron-3-ultra-550b": {
+    "model": "nemotron-3-ultra-550b",
+    "t1": {
+      "status": "PARTIAL(syn=False,strict=True,meth=True)",
+      "sec": 32.05,
+      "via": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "tokens": 821
+    },
+    "t2": {
+      "status": "PARTIAL(syn=False,while=True,ge=True,guard=True)",
+      "sec": 10.6,
+      "via": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "tokens": 958
+    },
+    "t3": {
+      "status": "PASS",
+      "sec": 13.67,
+      "via": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "tokens": 1279
+    }
+  },
+  "poolside-laguna-xs-2.1": {
+    "model": "poolside-laguna-xs-2.1",
+    "t1": {
+      "status": "PARTIAL(syn=False,strict=True,meth=True)",
+      "sec": 4.9,
+      "via": "nvidia/poolside/laguna-xs-2.1",
+      "tokens": 668
+    },
+    "t2": {
+      "status": "PARTIAL(syn=False,while=True,ge=True,guard=True)",
+      "sec": 1.21,
+      "via": "nvidia/poolside/laguna-xs-2.1",
+      "tokens": 382
+    },
+    "t3": {
+      "status": "PASS",
+      "sec": 4.18,
+      "via": "nvidia/poolside/laguna-xs-2.1",
+      "tokens": 739
+    }
+  },
+  "gpt-oss-120b": {
+    "model": "gpt-oss-120b",
+    "t1": {
+      "status": "PARTIAL(syn=False,strict=True,meth=True)",
+      "sec": 1.98,
+      "via": "groq/openai/gpt-oss-120b",
+      "tokens": 988
+    },
+    "t2": {
+      "status": "PARTIAL(syn=False,while=True,ge=True,guard=True)",
+      "sec": 1.27,
+      "via": "groq/openai/gpt-oss-120b",
+      "tokens": 744
+    },
+    "t3": {
+      "status": "PASS",
+      "sec": 2.38,
+      "via": "groq/openai/gpt-oss-120b",
+      "tokens": 1182
+    }
+  },
+  "gemini-3.5-flash-lite": {
+    "model": "gemini-3.5-flash-lite",
+    "t1": {
+      "status": "PARTIAL(syn=False,strict=True,meth=True)",
+      "sec": 1.83,
+      "via": "google/gemini-3.5-flash-lite",
+      "tokens": 648
+    },
+    "t2": {
+      "status": "PARTIAL(syn=False,while=True,ge=True,guard=True)",
+      "sec": 0.68,
+      "via": "google/gemini-3.5-flash-lite",
+      "tokens": 341
+    },
+    "t3": {
+      "status": "PASS",
+      "sec": 1.71,
+      "via": "google/gemini-3.5-flash-lite",
+      "tokens": 776
+    }
+  }
+}

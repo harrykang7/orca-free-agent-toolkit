@@ -1,0 +1,25 @@
+# secrets / local state -- never commit
+.env
+.env.*
+!*.env.example
+*.pem
+*.key
+auth.json
+*.db
+*.sqlite*
+opencode.json
+!configs/opencode.example.json
+# logs, runs, downloads
+*.log
+*.log.old
+launcher-logs/
+benchmarks/my-run*/
+downloads/
+*.zip
+*.exe
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/

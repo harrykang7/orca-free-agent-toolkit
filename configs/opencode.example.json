@@ -1,0 +1,39 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "freellmapi/auto",
+  "small_model": "freellmapi/gpt-oss-120b",
+  "provider": {
+    "freellmapi": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "FreeLLMAPI (local free pool)",
+      "options": {
+        "baseURL": "http://127.0.0.1:31415/v1"
+      },
+      "models": {
+        "auto": {
+          "name": "FreeLLMAPI auto routing",
+          "limit": { "context": 262144, "output": 16384 }
+        },
+        "gpt-oss-120b": {
+          "name": "GPT-OSS 120B (via free pool)",
+          "limit": { "context": 131072, "output": 16384 }
+        },
+        "gemini-3.5-flash-lite": {
+          "name": "Gemini 3.5 Flash-Lite (via free pool)",
+          "limit": { "context": 1048576, "output": 16384 }
+        }
+      }
+    }
+  },
+  "mcp": {
+    "Roblox_Studio": {
+      "type": "local",
+      "command": ["cmd.exe", "/c", "<PATH_TO>\\roblox-mcp.cmd"],
+      "enabled": false
+    }
+  },
+  "compaction": {
+    "auto": true,
+    "prune": true
+  }
+}
